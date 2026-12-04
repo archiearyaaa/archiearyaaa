@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-hero.gif" width="100%" alt="Archie Arya Manggala Cyber ASCII Hero" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-hero.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-hero-light.gif" />
+  <img alt="Archie Arya Manggala Cyber ASCII Hero" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-hero.gif" width="100%" />
+</picture>
 
 <br /><br />
 
@@ -20,7 +24,11 @@
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider-light.svg" />
+    <img alt="divider" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" />
+  </picture>
 </div>
 
 ### 👨‍💻 About Me
@@ -46,7 +54,11 @@ profile:
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider-light.svg" />
+    <img alt="divider" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" />
+  </picture>
 </div>
 
 ### 🏆 Experience, Publications & Certifications
@@ -70,7 +82,11 @@ profile:
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider-light.svg" />
+    <img alt="divider" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" />
+  </picture>
 </div>
 
 ### 🛠️ Tech Stack & Tools
@@ -86,7 +102,11 @@ profile:
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider-light.svg" />
+    <img alt="divider" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" />
+  </picture>
 </div>
 
 ### 🚀 Featured Projects
@@ -102,12 +122,38 @@ profile:
 **📌 Open-Source Highlights**
 
 <div align="center">
+  <a href="https://github.com/archiearyaaa/dompetku">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=dompetku&amp;theme=tokyonight&amp;hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=dompetku&amp;bg_color=f8fafc&amp;title_color=0284c7&amp;text_color=334155&amp;icon_color=0284c7&amp;border_color=cbd5e1" />
+      <img alt="dompetku" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=dompetku&amp;theme=tokyonight&amp;hide_border=true" />
+    </picture>
+  </a>
+  <a href="https://github.com/archiearyaaa/usahaku">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=usahaku&amp;theme=tokyonight&amp;hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=usahaku&amp;bg_color=f8fafc&amp;title_color=0284c7&amp;text_color=334155&amp;icon_color=0284c7&amp;border_color=cbd5e1" />
+      <img alt="usahaku" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=usahaku&amp;theme=tokyonight&amp;hide_border=true" />
+    </picture>
+  </a>
+  <br />
+  <a href="https://github.com/archiearyaaa/archie-carwash">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=archie-carwash&amp;theme=tokyonight&amp;hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=archie-carwash&amp;bg_color=f8fafc&amp;title_color=0284c7&amp;text_color=334155&amp;icon_color=0284c7&amp;border_color=cbd5e1" />
+      <img alt="archie-carwash" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=archie-carwash&amp;theme=tokyonight&amp;hide_border=true" />
+    </picture>
+  </a>
+  <a href="https://github.com/archiearyaaa/archie-guitar">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=archie-guitar&amp;theme=tokyonight&amp;hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=archie-guitar&amp;bg_color=f8fafc&amp;title_color=0284c7&amp;text_color=334155&amp;icon_color=0284c7&amp;border_color=cbd5e1" />
+      <img alt="archie-guitar" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&amp;repo=archie-guitar&amp;theme=tokyonight&amp;hide_border=true" />
+    </picture>
+  </a>
+</div>
 
-[![dompetku](https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&repo=dompetku&theme=tokyonight&hide_border=true)](https://github.com/archiearyaaa/dompetku)
-[![usahaku](https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&repo=usahaku&theme=tokyonight&hide_border=true)](https://github.com/archiearyaaa/usahaku)
-
-[![archie-carwash](https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&repo=archie-carwash&theme=tokyonight&hide_border=true)](https://github.com/archiearyaaa/archie-carwash)
-[![archie-guitar](https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&repo=archie-guitar&theme=tokyonight&hide_border=true)](https://github.com/archiearyaaa/archie-guitar)
+<div align="center">
 
 Also check out: **[Hand Effect (OpenCV)](https://github.com/archiearyaaa/hand_effect)** · **[NumConvert Pro (TypeScript)](https://github.com/archiearyaaa/numconvert-pro)** · **[YSSP Website](https://github.com/archiearyaaa/MTP_YSSP)** · **[All 7+ Case Studies ↗](https://archiearyamanggala.vercel.app)**
 
@@ -116,29 +162,59 @@ Also check out: **[Hand Effect (OpenCV)](https://github.com/archiearyaaa/hand_ef
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider-light.svg" />
+    <img alt="divider" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" />
+  </picture>
 </div>
 
 ### 📊 GitHub Analytics
 
 <div align="center">
-
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=archiearyaaa&theme=tokyonight)
-
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=archiearyaaa&theme=tokyonight)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=archiearyaaa&theme=tokyonight)
-
-![Top Commit Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=archiearyaaa&theme=tokyonight)
-![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=archiearyaaa&theme=tokyonight&utcOffset=7)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=archiearyaaa&theme=tokyonight&hide_border=true)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=archiearyaaa&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=archiearyaaa&amp;theme=default" />
+    <img alt="Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=archiearyaaa&amp;theme=tokyonight" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=archiearyaaa&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=archiearyaaa&amp;theme=default" />
+    <img alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=archiearyaaa&amp;theme=tokyonight" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=archiearyaaa&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=archiearyaaa&amp;theme=default" />
+    <img alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=archiearyaaa&amp;theme=tokyonight" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=archiearyaaa&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=archiearyaaa&amp;theme=default" />
+    <img alt="Top Commit Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=archiearyaaa&amp;theme=tokyonight" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=archiearyaaa&amp;theme=tokyonight&amp;utcOffset=7" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=archiearyaaa&amp;theme=default&amp;utcOffset=7" />
+    <img alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=archiearyaaa&amp;theme=tokyonight&amp;utcOffset=7" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=archiearyaaa&amp;theme=tokyonight&amp;hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=archiearyaaa&amp;background=F8FAFC&amp;border=CBD5E1&amp;stroke=CBD5E1&amp;ring=0284C7&amp;fire=0284C7&amp;currStreakNum=0F172A&amp;sideNums=0F172A&amp;currStreakLabel=0284C7&amp;sideLabels=475569&amp;dates=64748B" />
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=archiearyaaa&amp;theme=tokyonight&amp;hide_border=true" />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider-light.svg" />
+    <img alt="divider" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" />
+  </picture>
 </div>
 
 ### 👾 Contribution Activity
@@ -160,7 +236,9 @@ Also check out: **[Hand Effect (OpenCV)](https://github.com/archiearyaaa/hand_ef
 <br />
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-footer.gif" width="100%" alt="Thanks for visiting! Keep learning, keep building, and keep improving." />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-footer.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-footer-light.gif" />
+    <img alt="Thanks for visiting! Keep learning, keep building, and keep improving." src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-footer.gif" width="100%" />
+  </picture>
 </div>
