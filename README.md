@@ -1,18 +1,18 @@
 <div align="center">
 
-![Archie Arya Manggala](https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/banner.jpg)
+<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-profile.gif" width="460" alt="Archie Arya Manggala ASCII Portrait" />
 
 <br />
 
-<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-profile.gif" width="460" alt="Archie Arya Manggala ASCII Animation" />
+<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-title.gif" width="660" alt="Archie Arya Manggala Animated Title" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Engineering+Technology+Student+%40+Polman+Babel;Full-Stack+Web+%26+Mobile+Developer+(Laravel+%E2%80%A2+Next.js+%E2%80%A2+Flutter);AI%2C+Computer+Vision+%26+Smart+IoT+Explorer+(YOLO+%E2%80%A2+ESP32+%E2%80%A2+RPi))](https://archiearyamanggala.vercel.app)
+<br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://archiearyamanggala.vercel.app)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/archiearyamanggala/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/archiearyaaa/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/archiearyaaa)
-![Profile Views](https://komarev.com/ghpvc/?username=archiearyaaa&label=Profile%20Views&color=0077b6&style=flat-square)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/archiearyaaa)
+![Profile Views](https://komarev.com/ghpvc/?username=archiearyaaa&label=Profile%20Views&color=0284c7&style=for-the-badge)
 
 </div>
 
@@ -22,13 +22,19 @@
 
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="24" alt="wave" /> &nbsp; **Hi there! I'm Archie Arya Manggala** — a Software Engineering Technology student from **Bangka Belitung, Indonesia** 🇮🇩
 
-- 🎓 &nbsp; **D4 Software Engineering Technology** student at **Politeknik Manufaktur Negeri Bangka Belitung**
-- 💼 &nbsp; Software Engineering Intern at **PT TIMAH Tbk.** — built **SIGITA**, an enterprise IT warehouse & asset management system
-- 💻 &nbsp; Building modern **web & mobile apps** with **Laravel**, **Next.js**, **TypeScript**, and **Flutter**
-- 🤖 &nbsp; Exploring **YOLO object detection**, **Computer Vision (OpenCV)**, and **Smart IoT (Raspberry Pi & ESP32)**
-- 🛡️ &nbsp; Interested in **Cybersecurity**, **UI/UX Design**, and scalable system architecture
-- 🌐 &nbsp; Explore my full portfolio at **[archiearyamanggala.vercel.app](https://archiearyamanggala.vercel.app)**
-- 🤝 &nbsp; Open to collaboration, internships, and impactful engineering projects
+```yaml
+profile:
+  role       : "D4 Software Engineering Technology @ Polman Babel"
+  experience : "Software Engineering Intern @ PT TIMAH Tbk. (SIGITA)"
+  focus      : ["Full-Stack Web", "Flutter Mobile", "AI & Computer Vision", "Smart IoT"]
+  exploring  : ["YOLO Object Detection", "Cybersecurity", "Cloud Architecture"]
+  portfolio  : "https://archiearyamanggala.vercel.app"
+  status     : "Open to collaboration, internships & impactful engineering projects"
+```
+
+- 💻 &nbsp; Building scalable **web & mobile applications** with **Laravel**, **Next.js**, **TypeScript**, and **Flutter**
+- 🤖 &nbsp; Integrating **AI / Computer Vision (YOLO & OpenCV)** with **Smart IoT (Raspberry Pi 5 & ESP32)**
+- 🌐 &nbsp; Explore live demos & case studies at **[archiearyamanggala.vercel.app](https://archiearyamanggala.vercel.app)**
 
 ---
 
@@ -99,6 +105,6 @@
 
 *Thanks for visiting! Keep learning, keep building, and keep improving.* 🚀
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:0d1117&height=100&section=footer)
 
 </div>
