@@ -22,6 +22,38 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
 
+      - name: Apply blue ASCII color theme
+        run: |
+          python3 - << 'EOF'
+          import pathlib, re
+
+          dark = pathlib.Path("dist/pacman-contribution-graph-dark.svg")
+          if dark.exists():
+              s = dark.read_text(encoding="utf-8")
+              for old, new in [
+                  ("#0e4429", "#1e3a8a"),
+                  ("#006d32", "#2563eb"),
+                  ("#26a641", "#38bdf8"),
+                  ("#39d353", "#7dd3fc"),
+              ]:
+                  s = re.sub(re.escape(old), new, s, flags=re.IGNORECASE)
+              s = re.sub(r'(<rect id="w[^"]+"[^>]*fill=")#ffffff(")', r'\1#3b82f6\2', s, flags=re.IGNORECASE)
+              dark.write_text(s, encoding="utf-8")
+
+          light = pathlib.Path("dist/pacman-contribution-graph.svg")
+          if light.exists():
+              s = light.read_text(encoding="utf-8")
+              for old, new in [
+                  ("#9be9a8", "#bae6fd"),
+                  ("#40c463", "#60a5fa"),
+                  ("#30a14e", "#2563eb"),
+                  ("#216e39", "#1e3a8a"),
+              ]:
+                  s = re.sub(re.escape(old), new, s, flags=re.IGNORECASE)
+              s = re.sub(r'(<rect id="w[^"]+"[^>]*fill=")#000000(")', r'\1#1d4ed8\2', s, flags=re.IGNORECASE)
+              light.write_text(s, encoding="utf-8")
+          EOF
+
       - name: Push SVG to output-pacman branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
