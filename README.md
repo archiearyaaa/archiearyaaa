@@ -93,8 +93,6 @@ profile:
 
 <div align="center">
 
-*Thanks for visiting! Keep learning, keep building, and keep improving.* 🚀
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:0d1117&height=100&section=footer)
+<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-footer.gif" width="100%" alt="Thanks for visiting! Keep learning, keep building, and keep improving." />
 
 </div>
