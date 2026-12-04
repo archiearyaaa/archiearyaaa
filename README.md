@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-profile.gif" width="460" alt="Archie Arya Manggala ASCII Portrait" />
+<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-hero.gif" width="100%" alt="Archie Arya Manggala Cyber ASCII Hero" />
 
-<br />
-
-<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-title.gif" width="660" alt="Archie Arya Manggala Animated Title" />
-
-<br />
+<br /><br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://archiearyamanggala.vercel.app)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/archiearyamanggala/)
@@ -85,18 +81,12 @@ profile:
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/output/snake.svg" />
     <img alt="Snake Contribution Graph" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/output/snake-dark.svg" />
   </picture>
-</div>
-
-<div align="center">
-  <details>
-    <summary>🕹️ <b>Pacman Contribution Mode</b></summary>
-    <br />
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/output-pacman/pacman-contribution-graph-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/output-pacman/pacman-contribution-graph.svg" />
-      <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/output-pacman/pacman-contribution-graph-dark.svg" />
-    </picture>
-  </details>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/output-pacman/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/output-pacman/pacman-contribution-graph.svg" />
+    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/output-pacman/pacman-contribution-graph-dark.svg" />
+  </picture>
 </div>
 
 ---
