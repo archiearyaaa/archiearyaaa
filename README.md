@@ -4,15 +4,20 @@
 
 <br /><br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://archiearyamanggala.vercel.app)
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/archiearyamanggala/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/archiearyaaa/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/archiearyaaa)
-![Profile Views](https://komarev.com/ghpvc/?username=archiearyaaa&label=Profile%20Views&color=0284c7&style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://archiearyamanggala.vercel.app)
+[![Email](https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:archiearyamanggala7@gmail.com)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/archiearyamanggala/)
+[![Instagram](https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/archiearyaaa/)
+[![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/archiearyaaa)
+![Profile Views](https://komarev.com/ghpvc/?username=archiearyaaa&label=Profile%20Views&color=1e3a8a&style=for-the-badge)
 
 </div>
 
----
+<br />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+</div>
 
 ### 👨‍💻 About Me
 
@@ -20,43 +25,95 @@
 
 ```yaml
 profile:
-  role       : "D4 Software Engineering Technology @ Polman Babel"
-  experience : "Software Engineering Intern @ PT TIMAH Tbk. (SIGITA)"
-  focus      : ["Full-Stack Web", "Flutter Mobile", "AI & Computer Vision", "Smart IoT"]
-  exploring  : ["YOLO Object Detection", "Cybersecurity", "Cloud Architecture"]
-  portfolio  : "https://archiearyamanggala.vercel.app"
-  status     : "Open to collaboration, internships & impactful engineering projects"
+  role         : "D4 Software Engineering Technology @ Polman Babel"
+  experience   : "Software Engineering & ICT Intern @ PT TIMAH Tbk."
+  publications : "ISBN Book + SINTA 3 & J-INTECH Journals (YOLO & IoT)"
+  focus        : ["Full-Stack Web", "Flutter Mobile", "AI & Computer Vision", "Smart IoT"]
+  exploring    : ["Cybersecurity (OWASP)", "Cloud Architecture", "YOLOv12 Edge AI"]
+  portfolio    : "https://archiearyamanggala.vercel.app"
+  contact      : "archiearyamanggala7@gmail.com"
 ```
 
 - 💻 &nbsp; Building scalable **web & mobile applications** with **Laravel**, **Next.js**, **TypeScript**, and **Flutter**
 - 🤖 &nbsp; Integrating **AI / Computer Vision (YOLO & OpenCV)** with **Smart IoT (Raspberry Pi 5 & ESP32)**
+- 🛡️ &nbsp; Exploring **Web Application Security** and **secure system architecture**
 - 🌐 &nbsp; Explore live demos & case studies at **[archiearyamanggala.vercel.app](https://archiearyamanggala.vercel.app)**
 
----
+<br />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+</div>
+
+### 🏆 Experience, Publications & Certifications
+
+**💼 Experience & Leadership**
+
+| Period | Role & Organization | Highlights |
+| :--- | :--- | :--- |
+| **2025 – 2026** | **Software Engineering & ICT Intern** · *PT TIMAH Tbk. (Danantara Indonesia)* | Initiated & built **SIGITA** (`Laravel`, `PHP 8.2`, `MySQL`) for centralized IT inventory & asset numbering; handled IT operations & LAN maintenance |
+| **2024 – 2025** | **Head of Design & Documentation (KOMINFO)** · *HMJ Tektronika (Kabinet Aksi Baskara)* | Led visual identity, event multimedia documentation, and digital publications for the Electrical & Informatics Engineering department |
+| **2023 – Now** | **D4 Software Engineering Technology** · *Politeknik Manufaktur Negeri Bangka Belitung* | Focusing on software engineering, database systems, AI/Computer Vision, and Smart IoT |
+
+**📚 Publications & Certifications**
+
+- 📖 &nbsp; **Published Book (`ISBN: 978-634-307-078-8`)** — *Klasifikasi Sampah Menggunakan YOLO dan IoT* *(Penerbit IDE BUKU)*
+- 📄 &nbsp; **National Journal (`J-INTECH`, Vol. 14 No. 4, Dec 2026 — Accepted)** — *YOLOv12n-Based Household Waste Classification Integrated with a Website*
+- 📄 &nbsp; **SINTA 3 Accredited Journal (`Jurnal semanTIK`, Vol. 12 No. 1, 2026 — Accepted)** — *Sistem Klasifikasi dan Monitoring Sampah secara Real-Time Berbasis Internet of Things (IoT)*
+- 🏅 &nbsp; **Industrial Internship Certificate (PKL)** — ICT Division, **PT TIMAH Tbk.** *(2025 – 2026)*
+- 🏅 &nbsp; **Fast Track Bootcamp in Business Development** — **Rocket Digital Academy** *(2026)*
+
+<br />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+</div>
 
 ### 🛠️ Tech Stack & Tools
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) |
-| **Frameworks & Mobile** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) |
-| **Databases & Tools** | ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white) ![VS Code](https://custom-icon-badges.demolab.com/badge/VS_Code-0078D4?style=for-the-badge&logo=vscode&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white) |
-| **AI, Vision & IoT** | ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white) |
+| **Languages** | ![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css&logoColor=38BDF8) ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6) ![PHP](https://img.shields.io/badge/PHP-0f172a?style=for-the-badge&logo=php&logoColor=8993BE) ![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB) ![Dart](https://img.shields.io/badge/Dart-0f172a?style=for-the-badge&logo=dart&logoColor=0175C2) ![C++](https://img.shields.io/badge/C++-0f172a?style=for-the-badge&logo=cplusplus&logoColor=00599C) |
+| **Frameworks & Mobile** | ![Laravel](https://img.shields.io/badge/Laravel-0f172a?style=for-the-badge&logo=laravel&logoColor=FF2D20) ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Flutter](https://img.shields.io/badge/Flutter-0f172a?style=for-the-badge&logo=flutter&logoColor=02569B) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0f172a?style=for-the-badge&logo=bootstrap&logoColor=7952B3) |
+| **Databases & Tools** | ![MySQL](https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=4479A1) ![SQLite](https://img.shields.io/badge/SQLite-0f172a?style=for-the-badge&logo=sqlite&logoColor=38BDF8) ![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032) ![VS Code](https://custom-icon-badges.demolab.com/badge/VS_Code-0f172a?style=for-the-badge&logo=vscode&logoColor=007ACC) ![Figma](https://img.shields.io/badge/Figma-0f172a?style=for-the-badge&logo=figma&logoColor=F24E1E) ![Postman](https://img.shields.io/badge/Postman-0f172a?style=for-the-badge&logo=Postman&logoColor=FF6C37) |
+| **AI, Vision & IoT** | ![YOLO](https://img.shields.io/badge/YOLO-0f172a?style=for-the-badge&logo=yolo&logoColor=38BDF8) ![OpenCV](https://img.shields.io/badge/OpenCV-0f172a?style=for-the-badge&logo=OpenCV&logoColor=5C3EE8) ![Roboflow](https://img.shields.io/badge/Roboflow-0f172a?style=for-the-badge&logo=roboflow&logoColor=6706CE) ![Arduino](https://img.shields.io/badge/Arduino-0f172a?style=for-the-badge&logo=Arduino&logoColor=00979D) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-0f172a?style=for-the-badge&logo=Raspberry%20Pi&logoColor=C51A4A) ![ESP32](https://img.shields.io/badge/ESP32-0f172a?style=for-the-badge&logo=espressif&logoColor=E7352C) |
+| **Security Testing** | ![Burp Suite](https://img.shields.io/badge/Burp_Suite-0f172a?style=for-the-badge&logo=burpsuite&logoColor=FF6633) ![Wireshark](https://img.shields.io/badge/Wireshark-0f172a?style=for-the-badge&logo=wireshark&logoColor=1679A7) |
 
----
+<br />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+</div>
 
 ### 🚀 Featured Projects
 
-| Project | Overview | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| ♻️ **WasteSort** | AI & IoT smart waste classification system sorting Organic, Inorganic, and B3 waste with real-time notifications | `YOLO` `OpenCV` `Raspberry Pi 5` `ESP32` `Next.js` | [Frontend Repo](https://github.com/archiearyaaa/frontend_sampah) |
-| 🏢 **SIGITA** | Enterprise IT warehouse & asset inventory management system built during internship at **PT TIMAH Tbk.** | `Laravel` `PHP 8.2` `MySQL` `Bootstrap 5` `Chart.js` | [Showcase](https://archiearyamanggala.vercel.app) |
-| 💰 **DompetKu** | Personal finance tracking mobile app with local persistence | `Flutter` `Dart` `SQLite` | [Repository](https://github.com/archiearyaaa/dompetku) |
-| 🏪 **UsahaKu** | Sales and financial management mobile application for small businesses | `Flutter` `Dart` | [Repository](https://github.com/archiearyaaa/usahaku) |
-| ✋ **Hand Effect** | Computer-vision gesture recognition and visual effects prototype | `Python` `OpenCV` | [Repository](https://github.com/archiearyaaa/hand_effect) |
-| 🔢 **NumConvert Pro** | Fast multi-base number system converter web application | `TypeScript` | [Repository](https://github.com/archiearyaaa/numconvert-pro) |
+**✨ Flagship Case Studies**
 
----
+| 🏢 SIGITA — IT Warehouse & Asset System | ♻️ WasteSort — AI & IoT Smart Classifier |
+| :---: | :---: |
+| [![SIGITA Showcase](https://archiearyamanggala.vercel.app/images/projects/sigita-showcase.jpg)](https://archiearyamanggala.vercel.app) | [![WasteSort Showcase](https://archiearyamanggala.vercel.app/images/projects/wastesort-showcase.jpg)](https://github.com/archiearyaaa/frontend_sampah) |
+| Centralized IT inventory & asset management system built during internship at **PT TIMAH Tbk.** | Real-time Organic, Inorganic & B3 waste classifier using **YOLOv12n**, **Raspberry Pi 5** & **ESP32** |
+| `Laravel` · `PHP 8.2` · `MySQL` · `Bootstrap 5` · `Chart.js` | `Next.js` · `TypeScript` · `Python` · `YOLOv12n` · `ESP32` |
+
+**📌 Open-Source Highlights**
+
+<div align="center">
+
+[![dompetku](https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&repo=dompetku&theme=tokyonight&hide_border=true)](https://github.com/archiearyaaa/dompetku)
+[![usahaku](https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&repo=usahaku&theme=tokyonight&hide_border=true)](https://github.com/archiearyaaa/usahaku)
+
+[![archie-carwash](https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&repo=archie-carwash&theme=tokyonight&hide_border=true)](https://github.com/archiearyaaa/archie-carwash)
+[![archie-guitar](https://github-readme-stats-fast.vercel.app/api/pin/?username=archiearyaaa&repo=archie-guitar&theme=tokyonight&hide_border=true)](https://github.com/archiearyaaa/archie-guitar)
+
+Also check out: **[Hand Effect (OpenCV)](https://github.com/archiearyaaa/hand_effect)** · **[NumConvert Pro (TypeScript)](https://github.com/archiearyaaa/numconvert-pro)** · **[YSSP Website](https://github.com/archiearyaaa/MTP_YSSP)** · **[All 7+ Case Studies ↗](https://archiearyamanggala.vercel.app)**
+
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+</div>
 
 ### 📊 GitHub Analytics
 
@@ -67,11 +124,18 @@ profile:
 ![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=archiearyaaa&theme=tokyonight)
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=archiearyaaa&theme=tokyonight)
 
+![Top Commit Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=archiearyaaa&theme=tokyonight)
+![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=archiearyaaa&theme=tokyonight&utcOffset=7)
+
 ![GitHub Streak](https://streak-stats.demolab.com?user=archiearyaaa&theme=tokyonight&hide_border=true)
 
 </div>
 
----
+<br />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/cyber-divider.svg" width="100%" alt="divider" />
+</div>
 
 ### 👾 Contribution Activity
 
@@ -89,7 +153,7 @@ profile:
   </picture>
 </div>
 
----
+<br />
 
 <div align="center">
 
