@@ -11,6 +11,10 @@
 [![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/archiearyaaa)
 ![Profile Views](https://komarev.com/ghpvc/?username=archiearyaaa&label=Profile%20Views&color=1e3a8a&style=for-the-badge)
 
+<br /><br />
+
+🌐 **🇬🇧 English** &nbsp;·&nbsp; [🇮🇩 Bahasa Indonesia](https://github.com/archiearyaaa/archiearyaaa/blob/main/README.id.md)
+
 </div>
 
 <br />
@@ -57,9 +61,9 @@ profile:
 
 **📚 Publications & Certifications**
 
-- 📖 &nbsp; **Published Book (`ISBN: 978-634-307-078-8`)** — *Klasifikasi Sampah Menggunakan YOLO dan IoT* *(Penerbit IDE BUKU)*
-- 📄 &nbsp; **National Journal (`J-INTECH`, Vol. 14 No. 4, Dec 2026 — Accepted)** — *YOLOv12n-Based Household Waste Classification Integrated with a Website*
-- 📄 &nbsp; **SINTA 3 Accredited Journal (`Jurnal semanTIK`, Vol. 12 No. 1, 2026 — Accepted)** — *Sistem Klasifikasi dan Monitoring Sampah secara Real-Time Berbasis Internet of Things (IoT)*
+- 📖 &nbsp; **Published Book (`ISBN: 978-634-307-078-8`)** — [*Klasifikasi Sampah Menggunakan YOLO dan IoT*](https://idebuku.id/store/product/klasifikasi-sampah-menggunakan-yolo-dan-iot/) *(Penerbit IDE BUKU)* · [Idebuku Store ↗](https://idebuku.id/store/product/klasifikasi-sampah-menggunakan-yolo-dan-iot/)
+- 📄 &nbsp; **National Journal (`J-INTECH`, Vol. 14 No. 4, Dec 2026 — Accepted)** — *YOLOv12n-Based Household Waste Classification Integrated with a Website* · [LoA PDF ↗](https://archiearyamanggala.vercel.app/documents/LoA-YOLOv12n-J-INTECH.pdf)
+- 📄 &nbsp; **SINTA 3 Accredited Journal (`Jurnal semanTIK`, Vol. 12 No. 1, 2026 — Accepted)** — *Sistem Klasifikasi dan Monitoring Sampah secara Real-Time Berbasis Internet of Things (IoT)* · [LoA PDF ↗](https://archiearyamanggala.vercel.app/documents/LoA-WasteSort-IoT-Jurnal-semanTIK.pdf) · [Journal Portal ↗](https://semantik.uho.ac.id/index.php/journal)
 - 🏅 &nbsp; **Industrial Internship Certificate (PKL)** — ICT Division, **PT TIMAH Tbk.** *(2025 – 2026)*
 - 🏅 &nbsp; **Fast Track Bootcamp in Business Development** — **Rocket Digital Academy** *(2026)*
 
