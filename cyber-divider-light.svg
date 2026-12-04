@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="24" viewBox="0 0 1040 24" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="8" viewBox="0 0 1040 8" fill="none">
   <defs>
     <linearGradient id="lineGradLight" x1="0" y1="0" x2="1040" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
       <stop offset="18%" stop-color="#93c5fd" stop-opacity="0.8" />
-      <stop offset="46%" stop-color="#0284c7" stop-opacity="0.95" />
-      <stop offset="54%" stop-color="#0d9488" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.95" />
       <stop offset="82%" stop-color="#93c5fd" stop-opacity="0.8" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
@@ -15,14 +14,6 @@
       <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1220 0" dur="3.6s" repeatCount="indefinite" />
     </linearGradient>
   </defs>
-  <rect x="0" y="11" width="1040" height="1.5" fill="url(#lineGradLight)" />
-  <rect x="0" y="11" width="1040" height="1.5" fill="url(#pulseGradLight)" opacity="0.85" />
-  <polygon points="520,4 526,12 520,20 514,12" fill="#f8fafc" stroke="#0284c7" stroke-width="1.3">
-    <animate attributeName="opacity" values="0.7;1;0.7" dur="2.4s" repeatCount="indefinite" />
-  </polygon>
-  <polygon points="520,8 523,12 520,16 517,12" fill="#0d9488">
-    <animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" repeatCount="indefinite" />
-  </polygon>
-  <circle cx="496" cy="12" r="1.5" fill="#0284c7" opacity="0.85" />
-  <circle cx="544" cy="12" r="1.5" fill="#0d9488" opacity="0.85" />
+  <rect x="0" y="3" width="1040" height="2" rx="1" fill="url(#lineGradLight)" />
+  <rect x="0" y="3" width="1040" height="2" rx="1" fill="url(#pulseGradLight)" opacity="0.9" />
 </svg>
