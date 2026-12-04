@@ -2,6 +2,10 @@
 
 ![Archie Arya Manggala](https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/banner.jpg)
 
+<br />
+
+<img src="https://raw.githubusercontent.com/archiearyaaa/archiearyaaa/main/ascii-profile.gif" width="460" alt="Archie Arya Manggala ASCII Animation" />
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Engineering+Technology+Student+%40+Polman+Babel;Full-Stack+Web+%26+Mobile+Developer+(Laravel+%E2%80%A2+Next.js+%E2%80%A2+Flutter);AI%2C+Computer+Vision+%26+Smart+IoT+Explorer+(YOLO+%E2%80%A2+ESP32+%E2%80%A2+RPi))](https://archiearyamanggala.vercel.app)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://archiearyamanggala.vercel.app)
