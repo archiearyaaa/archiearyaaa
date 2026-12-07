@@ -12,6 +12,7 @@
 [![Resume / CV](https://img.shields.io/badge/Resume_/_CV-0f172a?style=for-the-badge&logo=readthedocs&logoColor=2DD4BF)](https://archiearyamanggala.vercel.app/cv/CV_Archie_Arya_Manggala.pdf)
 [![Email](https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:archiearyamanggala7@gmail.com)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/archiearyamanggala/)
+[![Instagram](https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/archiearyaaa/)
 [![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/archiearyaaa)
 ![Profile Views](https://komarev.com/ghpvc/?username=archiearyaaa&label=Profile%20Views&color=1e3a8a&style=for-the-badge)
 
@@ -110,7 +111,7 @@ profile:
 | 🏢 SIGITA — IT Warehouse & Asset System | ♻️ WasteSort — AI & IoT Smart Classifier |
 | :---: | :---: |
 | [![SIGITA Showcase](https://archiearyamanggala.vercel.app/images/projects/sigita-showcase.jpg)](https://archiearyamanggala.vercel.app) | [![WasteSort Showcase](https://archiearyamanggala.vercel.app/images/projects/wastesort-showcase.jpg)](https://github.com/archiearyaaa/frontend_sampah) |
-| Centralized IT inventory & asset management system built during internship at **PT TIMAH Tbk.** | Real-time Organic, Inorganic & B3 waste classifier using **YOLOv12n**, **Raspberry Pi 5** & **ESP32** |
+| Centralized IT asset & warehouse ledger at **PT TIMAH Tbk.** with stock in/out validation, low-stock alerts, multi-user roles, and PDF/Excel reporting | Trained on **5k+ images** using **YOLOv12n** edge inference on **Raspberry Pi 5** + **ESP32** actuation to classify **Organic, Inorganic & B3** waste in real time with WhatsApp alerts |
 | `Laravel` · `PHP 8.2` · `MySQL` · `Bootstrap 5` · `Chart.js` | `Next.js` · `TypeScript` · `Python` · `YOLOv12n` · `ESP32` |
 
 **📌 Open-Source Highlights**
