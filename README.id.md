@@ -9,9 +9,9 @@
 <br /><br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://archiearyamanggala.vercel.app)
+[![Resume / CV](https://img.shields.io/badge/Resume_/_CV-0f172a?style=for-the-badge&logo=readthedocs&logoColor=2DD4BF)](https://archiearyamanggala.vercel.app/cv/CV_Archie_Arya_Manggala.pdf)
 [![Email](https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:archiearyamanggala7@gmail.com)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/archiearyamanggala/)
-[![Instagram](https://img.shields.io/badge/Instagram-0f172a?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/archiearyaaa/)
 [![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/archiearyaaa)
 ![Profile Views](https://komarev.com/ghpvc/?username=archiearyaaa&label=Profile%20Views&color=1e3a8a&style=for-the-badge)
 
@@ -33,7 +33,7 @@
 
 ### 👨‍💻 Tentang Saya
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="24" alt="wave" /> &nbsp; **Halo! Saya Archie Arya Manggala** — mahasiswa **D4 Teknologi Rekayasa Perangkat Lunak** dari **Bangka Belitung, Indonesia** 🇮🇩
+Mahasiswa **D4 Teknologi Rekayasa Perangkat Lunak** di **Politeknik Manufaktur Negeri Bangka Belitung** yang berfokus pada pengembangan aplikasi web/mobile siap pakai serta sistem *edge* AI–IoT. Berpengalaman magang di **PT TIMAH Tbk.** dengan menginisiasi dan membangun **SIGITA** untuk digitalisasi inventaris aset & gudang IT, serta menulis **buku ber-ISBN** dan publikasi jurnal **J-INTECH** & **SINTA 3** mengenai klasifikasi sampah cerdas berbasis **YOLOv12n**.
 
 ```yaml
 profil:
@@ -45,11 +45,6 @@ profil:
   portfolio  : "https://archiearyamanggala.vercel.app"
   kontak     : "archiearyamanggala7@gmail.com"
 ```
-
-- 💻 &nbsp; Membangun **aplikasi web & mobile** yang skalabel menggunakan **Laravel**, **Next.js**, **TypeScript**, dan **Flutter**
-- 🤖 &nbsp; Mengintegrasikan **AI / Computer Vision (YOLO & OpenCV)** dengan **Smart IoT (Raspberry Pi 5 & ESP32)**
-- 🛡️ &nbsp; Mendalami **Keamanan Aplikasi Web (Cybersecurity)** serta arsitektur sistem yang aman
-- 🌐 &nbsp; Lihat demo langsung & studi kasus lengkap di **[archiearyamanggala.vercel.app](https://archiearyamanggala.vercel.app)**
 
 <br />
 
@@ -93,11 +88,10 @@ profil:
 
 | Kategori | Teknologi |
 | :--- | :--- |
-| **Bahasa Pemrograman** | ![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css&logoColor=38BDF8) ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6) ![PHP](https://img.shields.io/badge/PHP-0f172a?style=for-the-badge&logo=php&logoColor=8993BE) ![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB) ![Dart](https://img.shields.io/badge/Dart-0f172a?style=for-the-badge&logo=dart&logoColor=0175C2) ![C++](https://img.shields.io/badge/C++-0f172a?style=for-the-badge&logo=cplusplus&logoColor=00599C) |
-| **Framework & Mobile** | ![Laravel](https://img.shields.io/badge/Laravel-0f172a?style=for-the-badge&logo=laravel&logoColor=FF2D20) ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Flutter](https://img.shields.io/badge/Flutter-0f172a?style=for-the-badge&logo=flutter&logoColor=02569B) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0f172a?style=for-the-badge&logo=bootstrap&logoColor=7952B3) |
-| **Basis Data & Tools** | ![MySQL](https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=4479A1) ![SQLite](https://img.shields.io/badge/SQLite-0f172a?style=for-the-badge&logo=sqlite&logoColor=38BDF8) ![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032) ![VS Code](https://custom-icon-badges.demolab.com/badge/VS_Code-0f172a?style=for-the-badge&logo=vscode&logoColor=007ACC) ![Figma](https://img.shields.io/badge/Figma-0f172a?style=for-the-badge&logo=figma&logoColor=F24E1E) ![Postman](https://img.shields.io/badge/Postman-0f172a?style=for-the-badge&logo=Postman&logoColor=FF6C37) |
+| **Bahasa Pemrograman** | ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![PHP](https://img.shields.io/badge/PHP-0f172a?style=for-the-badge&logo=php&logoColor=8993BE) ![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB) ![Dart](https://img.shields.io/badge/Dart-0f172a?style=for-the-badge&logo=dart&logoColor=0175C2) ![C++](https://img.shields.io/badge/C++-0f172a?style=for-the-badge&logo=cplusplus&logoColor=00599C) |
+| **Framework & Mobile** | ![Laravel](https://img.shields.io/badge/Laravel-0f172a?style=for-the-badge&logo=laravel&logoColor=FF2D20) ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Flutter](https://img.shields.io/badge/Flutter-0f172a?style=for-the-badge&logo=flutter&logoColor=02569B) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC) |
+| **Basis Data & Tools** | ![MySQL](https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=4479A1) ![SQLite](https://img.shields.io/badge/SQLite-0f172a?style=for-the-badge&logo=sqlite&logoColor=38BDF8) ![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032) ![Figma](https://img.shields.io/badge/Figma-0f172a?style=for-the-badge&logo=figma&logoColor=F24E1E) ![Postman](https://img.shields.io/badge/Postman-0f172a?style=for-the-badge&logo=Postman&logoColor=FF6C37) |
 | **AI, Vision & IoT** | ![YOLO](https://img.shields.io/badge/YOLO-0f172a?style=for-the-badge&logo=yolo&logoColor=38BDF8) ![OpenCV](https://img.shields.io/badge/OpenCV-0f172a?style=for-the-badge&logo=OpenCV&logoColor=5C3EE8) ![Roboflow](https://img.shields.io/badge/Roboflow-0f172a?style=for-the-badge&logo=roboflow&logoColor=6706CE) ![Arduino](https://img.shields.io/badge/Arduino-0f172a?style=for-the-badge&logo=Arduino&logoColor=00979D) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-0f172a?style=for-the-badge&logo=Raspberry%20Pi&logoColor=C51A4A) ![ESP32](https://img.shields.io/badge/ESP32-0f172a?style=for-the-badge&logo=espressif&logoColor=E7352C) |
-| **Pengujian Keamanan** | ![Burp Suite](https://img.shields.io/badge/Burp_Suite-0f172a?style=for-the-badge&logo=burpsuite&logoColor=FF6633) ![Wireshark](https://img.shields.io/badge/Wireshark-0f172a?style=for-the-badge&logo=wireshark&logoColor=1679A7) |
 
 <br />
 
@@ -187,17 +181,6 @@ Lihat juga: **[Hand Effect (OpenCV)](https://github.com/archiearyaaa/hand_effect
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=archiearyaaa&amp;theme=tokyonight" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=archiearyaaa&amp;theme=default" />
     <img alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=archiearyaaa&amp;theme=tokyonight" />
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=archiearyaaa&amp;theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=archiearyaaa&amp;theme=default" />
-    <img alt="Top Commit Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=archiearyaaa&amp;theme=tokyonight" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=archiearyaaa&amp;theme=tokyonight&amp;utcOffset=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=archiearyaaa&amp;theme=default&amp;utcOffset=7" />
-    <img alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=archiearyaaa&amp;theme=tokyonight&amp;utcOffset=7" />
   </picture>
   <br />
   <picture>
